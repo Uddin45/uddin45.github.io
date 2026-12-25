@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html>
-<head>
-<title>Projects | Ashab Uddin</title>
 
+<html lang="en">
+<head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Projects | Ashab Uddin</title>
 <style>
 body{
 font-family:Arial;
@@ -62,74 +62,20 @@ line-height:1.6;
 font-weight:bold;
 color:#1a3c6e;
 }
+
+*{box-sizing:border-box} .container{width:min(100% - 40px, 1000px);padding-bottom:40px} nav{display:flex;flex-wrap:wrap;gap:16px} nav a{margin:0} a:focus-visible{outline:3px solid #2a4dbf;outline-offset:4px} .research-card li{margin:8px 0} .project h2{font-size:22px} @media(max-width:700px){nav{padding:16px 20px}.hero,.cards{flex-direction:column;align-items:stretch}.hero{padding:30px 0}.hero img{align-self:center}.research-grid{grid-template-columns:1fr}.hero-text h1{font-size:34px}}
 </style>
 </head>
-
 <body>
-
-<nav>
-<a href="index.html">Home</a>
-<a href="research.html">Research</a>
-<a href="projects.html">Projects</a>
-<a href="publications.html">Publications</a>
-</nav>
-
+<nav><a href="index.html">Home</a><a href="research.html">Research</a><a aria-current="page" href="projects.html">Projects</a><a href="publications.html">Publications</a></nav>
 <div class="container">
-
 <h1>Projects</h1>
-
-<h2 class="section-title">AI & Research Projects</h2>
-
-<div class="project">
-<h2>Adaptive Reward Clustering and Sampling (ARCS)</h2>
-<p>
-Developed an adaptive reward-based experience clustering and sampling method
-to improve replay efficiency, convergence stability, and learning performance
-in deep reinforcement learning systems.
-</p>
-<p class="tech">Technologies: Python, PyTorch, Deep Reinforcement Learning, Experience Replay</p>
-</div>
-
-<div class="project">
-<h2>DRL-Based Resource Allocation in Vehicular Edge Computing</h2>
-<p>
-Designed reinforcement learning models for latency-aware, energy-efficient,
-and constraint-aware task offloading in vehicular edge computing environments.
-The framework optimizes task completion, communication resources, and system reliability.
-</p>
-<p class="tech">Technologies: DRL, DQN, DDPG, Vehicular Edge Computing, Wireless Resource Allocation</p>
-</div>
-
-<div class="project">
-<h2>Multi-Agent Reinforcement Learning for Distributed Control</h2>
-<p>
-Developed multi-agent reinforcement learning frameworks for coordinated
-decision-making under uncertainty in distributed cyber-physical systems,
-with emphasis on stability, scalability, and reliable system operation.
-</p>
-<p class="tech">Technologies: MARL, CTDE, MADDPG, COMA, Distributed Systems</p>
-</div>
-
-<div class="project">
-<h2>Bilevel Leader–Follower Optimization Framework</h2>
-<p>
-Designed a hierarchical leader–follower reinforcement learning framework
-for constrained resource allocation, combining centralized coordination
-with distributed agent-level decision-making.
-</p>
-<p class="tech">Technologies: Stackelberg Game, CTDE, Multi-Agent DRL, Resource Allocation</p>
-</div>
-
-<div class="project">
-<h2>LSTM-MHA-Assisted DRL Caching for Vehicular Edge Networks</h2>
-<p>
-Contributed to a proactive edge caching framework using LSTM, multi-head attention,
-and DDQN to improve cache hit ratio, latency, and quality of experience in
-vehicular edge networks.
-</p>
-<p class="tech">Technologies: LSTM, Multi-Head Attention, DDQN, Edge Caching, Cabspotting Dataset</p>
-</div>
-
+<h2 class="section-title">AI &amp; Research Projects</h2>
+<div class="project"><h2>Adaptive Experience Replay (ARCS)</h2><p>Developed Adaptive Reward Clustering and Sampling for sample-efficient deep Q-learning. ARCS groups transitions by reward and samples near cluster centres.</p><p><strong>Evaluation:</strong> Mean reward over the final 100 episodes was approximately 11% higher than uniform or prioritized replay.</p><p class="tech">Technologies: Python, PyTorch, DQN, experience replay, clustering</p></div>
+<div class="project"><h2>Priority-Aware Sequential Decision-Making</h2><p>Modelled vehicular task scheduling as a Markov decision process and trained a DQN to select task priorities, servers and CPU frequencies.</p><p><strong>Evaluation:</strong> Task completion increased from 72.7% to 86.7%, and high-priority task completions nearly quintupled.</p><p class="tech">Technologies: DQN, Markov decision processes, scheduling, resource allocation</p></div>
+<div class="project"><h2>Counterfactual Multi-Agent Reinforcement Learning</h2><p>Adapted COMA for distributed scheduling under partial observability. A shared critic estimates each agent’s contribution through counterfactual credit assignment.</p><p><strong>Evaluation:</strong> Using local observations, agents reduced mean latency by approximately 6% compared with centralized deep Q-learning.</p><p class="tech">Technologies: COMA, MADDPG, CTDE, multi-agent reinforcement learning</p></div>
+<div class="project"><h2>Hierarchical Leader–Follower Reinforcement Learning</h2><p>Designed a Stackelberg-inspired model with a PPO leader for channel selection and MADDPG followers for power and CPU allocation.</p><p><strong>Evaluation:</strong> In three-user simulations, computation energy decreased by 94% relative to single-level deep RL while maintaining approximately 98% task completion.</p><p class="tech">Technologies: PPO, MADDPG, Stackelberg games, bilevel optimization</p></div>
+<div class="project"><h2>Attention-Based Forecasting and Proactive Caching</h2><p>Contributed to a policy combining LSTM with multi-head attention for demand forecasting and Double DQN for cache selection.</p><p><strong>Evaluation:</strong> Evaluated using San Francisco Cabspotting traces.</p><p class="tech">Technologies: LSTM, multi-head attention, DDQN, Cabspotting dataset</p></div>
 <div class="project">
 <h2>Traffic Sign Classification using CNNs</h2>
 <p>
@@ -139,9 +85,7 @@ and optimizers to analyze convergence and classification performance.
 </p>
 <p class="tech">Technologies: CNN, TensorFlow/Keras, Python, Computer Vision, GTSRB Dataset</p>
 </div>
-
 <h2 class="section-title">Industrial Automation Projects</h2>
-
 <div class="project">
 <h2>Schneider ETAP-Based Energy Management System</h2>
 <p>
@@ -152,7 +96,6 @@ energy-efficiency improvement.
 </p>
 <p class="tech">Technologies: Schneider ETAP, SCADA, Modbus TCP/IP, PLC, Energy Monitoring</p>
 </div>
-
 <div class="project">
 <h2>33 kV/11 kV/0.4 kV, 4 MVA Substation Installation and Commissioning</h2>
 <p>
@@ -162,7 +105,6 @@ and electrical infrastructure setup for large-scale manufacturing systems.
 </p>
 <p class="tech">Technologies: Power Distribution, Protection Coordination, Industrial Electrical Systems</p>
 </div>
-
 <div class="project">
 <h2>600 BPM KRONES CSD Beverage Production Line</h2>
 <p>
@@ -172,8 +114,6 @@ systems for real-time monitoring, synchronization, and production control.
 </p>
 <p class="tech">Technologies: KRONES, PLC, VFD, SCADA, Industrial Ethernet, High-Speed Automation</p>
 </div>
-
-</div>
-
+<div class="project"><h2>Industrial Energy and Reliability Optimization</h2><p>Analyzed recurring filler stoppages and revised maintenance routines. Redesigned HVAC controls, reducing electricity use by about 10%.</p><p class="tech">Technologies: Downtime analysis, HVAC controls, energy optimization</p></div><div class="project"><h2>Automated Steel Rod Counting and Rejection</h2><p>Programmed a Siemens S7-1200 PLC and configured a KTP panel for a 25-tonne-per-hour epoxy coating line.</p><p class="tech">Technologies: Siemens S7-1200, KTP HMI, industrial automation</p></div><div class="project"><h2>Energy-Efficient Denim Processing</h2><p>Tuned variable-frequency drives to reduce washing-floor energy use by about 5%; daylight sensors reduced lighting energy use by about 15%.</p><p class="tech">Technologies: VFDs, lighting controls, energy efficiency</p></div></div>
 </body>
 </html>
