@@ -1,183 +1,587 @@
+
 <!DOCTYPE html>
-
 <html lang="en">
-<head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Ashab Uddin | AI Researcher</title>
-<style>
-body{
-font-family:Arial;
-margin:0;
-background:#eef2f7;
-color:#333;
-}
 
-nav{
-background:white;
-padding:15px 40px;
-box-shadow:0px 2px 5px rgba(0,0,0,0.1);
-}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-nav a{
-margin-right:25px;
-text-decoration:none;
-font-weight:bold;
-color:#2a4dbf;
-}
+    <title>Ashab Uddin | AI & Reinforcement Learning Researcher</title>
 
-.container{
-width:1000px;
-margin:auto;
-}
+    <meta name="description"
+          content="Ashab Uddin - AI and Reinforcement Learning Researcher specializing in multi-agent learning, sample-efficient reinforcement learning, hierarchical decision-making and intelligent control.">
 
-.hero{
-display:flex;
-align-items:center;
-padding:60px 0;
-gap:40px;
-}
+    <style>
 
-.hero img{
-width:190px;
-border-radius:12px;
-box-shadow:0px 5px 15px rgba(0,0,0,0.15);
-}
+        * {
+            box-sizing: border-box;
+        }
 
-.hero-text h1{
-margin:0;
-color:#1a3c6e;
-font-size:42px;
-}
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background: #eef2f7;
+            color: #333;
+        }
 
-.hero-text h3{
-margin-top:10px;
-font-weight:normal;
-color:#2a4dbf;
-}
+        /* Navigation */
 
-.hero-text p{
-margin-top:15px;
-font-size:17px;
-line-height:1.7;
-}
+        nav {
+            background: white;
+            padding: 18px 40px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 28px;
+        }
 
-.highlight{
-font-weight:bold;
-color:#1a3c6e;
-}
+        nav a {
+            text-decoration: none;
+            font-weight: bold;
+            color: #2a4dbf;
+            padding-bottom: 5px;
+        }
 
-.buttons a{
-display:inline-block;
-padding:10px 18px;
-margin-right:10px;
-background:#2a4dbf;
-color:white;
-border-radius:6px;
-text-decoration:none;
-margin-top:10px;
-transition:0.3s;
-}
+        nav a:hover {
+            color: #1a3c6e;
+        }
 
-.buttons a:hover{
-background:#1d36a0;
-}
+        nav a[aria-current="page"] {
+            border-bottom: 2px solid #2a4dbf;
+        }
 
-.cards{
-display:flex;
-gap:30px;
-margin-top:40px;
-}
+        /* Main container */
 
-.card-link{
-text-decoration:none;
-color:inherit;
-flex:1;
-}
+        .container {
+            width: min(100% - 40px, 1100px);
+            margin: auto;
+            padding-bottom: 50px;
+        }
 
-.card{
-background:white;
-padding:30px;
-border-radius:10px;
-box-shadow:0px 3px 10px rgba(0,0,0,0.1);
-transition:0.3s;
-}
+        /* Hero section */
 
-.card:hover{
-transform:translateY(-6px);
-box-shadow:0px 8px 20px rgba(0,0,0,0.15);
-cursor:pointer;
-}
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 55px 0 35px;
+            gap: 40px;
+        }
 
-.card h2{
-color:#1a3c6e;
-margin-top:0;
-}
+        .hero img {
+            width: 190px;
+            height: auto;
+            flex-shrink: 0;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
 
-.contact{
-margin-top:18px;
-line-height:1.7;
-}
+        .hero-text {
+            flex: 1;
+            min-width: 0;
+        }
 
-.demo{
-margin-top:60px;
-text-align:center;
-padding-bottom:60px;
-}
+        .hero-text h1 {
+            margin: 0;
+            color: #1a3c6e;
+            font-size: 42px;
+        }
 
-.demo button{
-padding:12px 20px;
-background:#2a4dbf;
-color:white;
-border:none;
-border-radius:6px;
-cursor:pointer;
-font-size:16px;
-}
+        .hero-text h3 {
+            margin-top: 10px;
+            font-weight: normal;
+            color: #2a4dbf;
+            font-size: 21px;
+        }
 
-.demo button:hover{
-background:#1d36a0;
-}
+        .hero-text p {
+            margin-top: 15px;
+            font-size: 17px;
+            line-height: 1.7;
+        }
 
-*{box-sizing:border-box} .container{width:min(100% - 40px, 1000px);padding-bottom:40px} nav{display:flex;flex-wrap:wrap;gap:16px} nav a{margin:0} a:focus-visible{outline:3px solid #2a4dbf;outline-offset:4px} .research-card li{margin:8px 0} .project h2{font-size:22px} @media(max-width:700px){nav{padding:16px 20px}.hero,.cards{flex-direction:column;align-items:stretch}.hero{padding:30px 0}.hero img{align-self:center}.research-grid{grid-template-columns:1fr}.hero-text h1{font-size:34px}}
-</style>
+        /* Contact information */
+
+        .contact {
+            margin-top: 18px;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .contact a {
+            color: #2a4dbf;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* Profile buttons */
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 18px;
+        }
+
+        .buttons a {
+            display: inline-block;
+            padding: 11px 18px;
+            background: #2a4dbf;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .buttons a:hover {
+            background: #1d36a0;
+        }
+
+        /* Section headings */
+
+        .section-heading {
+            color: #1a3c6e;
+            font-size: 26px;
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+
+        /* Navigation cards */
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 20px;
+        }
+
+        .card-link {
+            display: flex;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .card {
+            background: white;
+            padding: 28px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-link:hover .card {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .card h2 {
+            color: #1a3c6e;
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 23px;
+        }
+
+        .card p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin-top: 0;
+        }
+
+        .card-action {
+            display: block;
+            margin-top: auto;
+            padding-top: 15px;
+            color: #2a4dbf;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* Technical expertise */
+
+        .expertise {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            margin-top: 35px;
+        }
+
+        .expertise h2 {
+            color: #1a3c6e;
+            font-size: 25px;
+            margin-top: 0;
+            margin-bottom: 22px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px 35px;
+        }
+
+        .skill-group h3 {
+            color: #2a4dbf;
+            font-size: 16px;
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+
+        .skill-group p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* Footer */
+
+        footer {
+            background: white;
+            border-top: 1px solid #dce2eb;
+            padding: 25px 20px;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #2a4dbf;
+            text-decoration: none;
+        }
+
+        /* Accessibility */
+
+        a:focus-visible {
+            outline: 3px solid #2a4dbf;
+            outline-offset: 4px;
+        }
+
+        /* Responsive layout */
+
+        @media (max-width: 800px) {
+
+            nav {
+                padding: 16px 20px;
+                gap: 20px;
+            }
+
+            .hero {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 35px 0 20px;
+                gap: 25px;
+            }
+
+            .hero img {
+                align-self: center;
+                width: 170px;
+            }
+
+            .hero-text h1 {
+                font-size: 34px;
+            }
+
+            .hero-text h3 {
+                font-size: 19px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .expertise {
+                padding: 24px;
+            }
+        }
+
+    </style>
 </head>
+
 <body>
-<nav><a aria-current="page" href="index.html">Home</a><a href="research.html">Research</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a></nav>
-<div class="container">
-<div class="hero">
-<img alt="Portrait of Ashab Uddin" src="profile.jpg"/>
-<div class="hero-text">
-<h1>Ashab Uddin</h1>
-<h3>AI &amp; Reinforcement Learning Researcher</h3>
-<p>I build and evaluate machine learning models in Python and PyTorch for scheduling and resource allocation in distributed systems. My doctoral research focuses on sample-efficient reinforcement learning, multi-agent coordination and hierarchical control, resulting in three first-author papers in IEEE Transactions journals.</p>
-<p>I also bring over a decade of industrial experience in automation and control, with a focus on equipment reliability and energy efficiency. My interests include adaptive learning, distributed optimization and intelligent cyber-physical systems.</p>
-<div class="contact"><b>Education:</b> PhD in Electrical Engineering, University of Windsor<br/>Successfully defended · Graduation expected January 2027<br/><b>Location:</b> Windsor, Ontario, Canada<br/><b>Email:</b> <a href="mailto:uddin81@uwindsor.ca">uddin81@uwindsor.ca</a></div>
-<div class="buttons">
-<a download="" href="Ashab_Uddin_Resume.pdf">Download Résumé</a>
-<a href="https://scholar.google.com/citations?user=esJNTh8AAAAJ">Google Scholar</a>
-<a href="https://www.linkedin.com/in/ashab-uddin-549b576b/">LinkedIn</a>
-</div>
-</div>
-</div>
-<div class="cards">
-<a class="card-link" href="research.html">
-<div class="card">
-<h2>Research</h2>
-<p>Sample-efficient reinforcement learning, multi-agent coordination, hierarchical control and sequential decision-making.</p>
-</div>
-</a>
-<a class="card-link" href="publications.html">
-<div class="card">
-<h2>Publications</h2>
-<p>Three first-author IEEE Transactions papers, conference publications and preprints.</p>
-</div>
-</a>
-</div>
-<div class="cards">
-<a class="card-link" href="projects.html">
-<div class="card">
-<h2>Projects</h2>
-<p>Research implementations, attention-based forecasting, computer vision and industrial automation.</p>
-</div>
-</a>
-</div><section class="card" style="margin-top:30px"><h2>Technical expertise</h2><p><b>Programming:</b> Python, C++, MATLAB, Git, Linux, Docker</p><p><b>Machine learning:</b> PyTorch, TensorFlow, Stable-Baselines3, AgileRL, PettingZoo, scikit-learn</p><p><b>Reinforcement learning:</b> DQN, PPO, AC, SAC, MADDPG, COMA, VDN, QMIX, game theory and bilevel optimization</p><p><b>Robotics:</b> ROS, Gazebo</p><p><b>Industrial automation:</b> Siemens and Allen-Bradley PLCs, SCADA, industrial networks and drives</p></section></div></body>
+
+    <!-- Navigation -->
+
+    <nav>
+        <a href="./index.html" aria-current="page">Home</a>
+        <a href="./research.html">Research</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./publications.html">Publications</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- Profile and professional summary -->
+
+        <section class="hero">
+
+            <img src="./profile.jpg"
+                 alt="Portrait of Ashab Uddin">
+
+            <div class="hero-text">
+
+                <h1>Ashab Uddin</h1>
+
+                <h3>
+                    AI &amp; Reinforcement Learning Researcher
+                </h3>
+
+                <p>
+                    I build and evaluate machine learning models in
+                    Python and PyTorch for scheduling and resource
+                    allocation in distributed systems. My doctoral
+                    research focuses on sample-efficient reinforcement
+                    learning, multi-agent coordination and hierarchical
+                    control, resulting in three first-author papers
+                    in IEEE Transactions journals.
+                </p>
+
+                <p>
+                    I also bring over a decade of industrial experience
+                    in automation and control, with a focus on equipment
+                    reliability and energy efficiency. My research
+                    interests include adaptive learning, distributed
+                    optimization and intelligent cyber-physical systems.
+                </p>
+
+                <!-- Contact information -->
+
+                <div class="contact">
+
+                    <b>Education:</b>
+                    PhD in Electrical Engineering, University of Windsor
+                    <br>
+
+                    Successfully defended · Graduation expected January 2027
+                    <br>
+
+                    <b>Location:</b>
+                    Windsor, Ontario, Canada
+                    <br>
+
+                    <b>Email:</b>
+                    <a href="mailto:uddin81@uwindsor.ca">
+                        uddin81@uwindsor.ca
+                    </a>
+
+                </div>
+
+                <!-- External links -->
+
+                <div class="buttons">
+
+                    <a href="./Ashab_Uddin_Resume.pdf" download>
+                        Download Résumé
+                    </a>
+
+                    <a href="https://scholar.google.com/citations?user=esJNTh8AAAAJ"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Google Scholar
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/ashab-uddin-549b576b/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+
+                    <a href="https://github.com/uddin45"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Research, projects and publications -->
+
+        <h2 class="section-heading">Research &amp; Portfolio</h2>
+
+        <section class="cards">
+
+            <!-- Research card -->
+
+            <a class="card-link" href="./research.html">
+
+                <div class="card">
+
+                    <h2>Research</h2>
+
+                    <p>
+                        Sample-efficient reinforcement learning,
+                        multi-agent coordination, hierarchical
+                        decision-making, game theory and distributed
+                        optimization.
+                    </p>
+
+                    <span class="card-action">
+                        Explore Research &rarr;
+                    </span>
+
+                </div>
+
+            </a>
+
+            <!-- Projects card -->
+
+            <a class="card-link" href="./projects.html">
+
+                <div class="card">
+
+                    <h2>Projects</h2>
+
+                    <p>
+                        Deep reinforcement learning frameworks,
+                        adaptive experience replay, attention-based
+                        forecasting, computer vision and industrial
+                        automation systems.
+                    </p>
+
+                    <span class="card-action">
+                        Explore Projects &rarr;
+                    </span>
+
+                </div>
+
+            </a>
+
+            <!-- Publications card -->
+
+            <a class="card-link" href="./publications.html">
+
+                <div class="card">
+
+                    <h2>Publications</h2>
+
+                    <p>
+                        Three first-author IEEE Transactions papers,
+                        international conference publications and
+                        research preprints in reinforcement learning
+                        and intelligent distributed systems.
+                    </p>
+
+                    <span class="card-action">
+                        View Publications &rarr;
+                    </span>
+
+                </div>
+
+            </a>
+
+        </section>
+
+        <!-- Technical expertise -->
+
+        <section class="expertise">
+
+            <h2>Technical Expertise</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-group">
+
+                    <h3>Programming &amp; Development Tools</h3>
+
+                    <p>
+                        Python, C++, MATLAB, Git, Linux, Docker
+                    </p>
+
+                </div>
+
+                <div class="skill-group">
+
+                    <h3>Machine Learning Frameworks</h3>
+
+                    <p>
+                        PyTorch, TensorFlow, Stable-Baselines3,
+                        AgileRL, PettingZoo, scikit-learn
+                    </p>
+
+                </div>
+
+                <div class="skill-group">
+
+                    <h3>Reinforcement Learning &amp; Optimization</h3>
+
+                    <p>
+                        DQN, PPO, Actor-Critic, SAC, MADDPG,
+                        COMA, VDN, QMIX, game theory,
+                        bilevel optimization
+                    </p>
+
+                </div>
+
+                <div class="skill-group">
+
+                    <h3>Data Analysis &amp; Simulation</h3>
+
+                    <p>
+                        NumPy, pandas, SciPy, Matplotlib,
+                        Simulink, wireless network simulation
+                    </p>
+
+                </div>
+
+                <div class="skill-group">
+
+                    <h3>Robotics &amp; Simulation Tools</h3>
+
+                    <p>
+                        Robot Operating System (ROS), Gazebo
+                    </p>
+
+                </div>
+
+                <div class="skill-group">
+
+                    <h3>Industrial Automation &amp; Control</h3>
+
+                    <p>
+                        Siemens and Allen-Bradley PLCs,
+                        TIA Portal, Studio 5000, WinCC,
+                        FactoryTalk View, EtherCAT,
+                        PROFINET, CAN, SERCOS III
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Ashab Uddin |
+            AI &amp; Reinforcement Learning Researcher
+        </p>
+
+        <p>
+            Windsor, Ontario, Canada |
+            <a href="mailto:uddin81@uwindsor.ca">
+                uddin81@uwindsor.ca
+            </a>
+        </p>
+
+    </footer>
+
+</body>
+
 </html>
